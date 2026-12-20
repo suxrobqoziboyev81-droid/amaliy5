@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="REST Countries ochiq API orqali davlatlar haqida ma'lumot qidirish sahifasi.">
+    <title>Tashqi API (REST Countries) | Dasturlash Atamalari Lug'ati</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="yuqori">
+    <header class="sayt-sarlavha">
+        <div class="konteyner">
+            <h1>Tashqi API: Dunyo Davlatlari Ma'lumotnomasi</h1>
+            <p class="sarlavha-ost">REST Countries kalitsiz ochiq API'dan async/await va fetch orqali real vaqtda ma'lumot olish</p>
+        </div>
+    </header>
+
+    <nav class="asosiy-menyu">
+        <a href="index.html" class="brend-nomi">IT Lug'at &middot; UrDU</a>
+        <div class="nav-amallar">
+            <a href="katalog.html" class="sevimli-yorliq" title="Sevimli modullar">★ <span id="sevimli-soni">0</span></a>
+            <button type="button" id="mavzu-tugma" class="mavzu-tugma">☾ Tungi rejim</button>
+            <button type="button" id="mobil-menyu-tugma" class="hamburger-tugma" aria-expanded="false" aria-label="Menyuni ochish">☰</button>
+        </div>
+        <ul id="nav-royxat">
+            <li><a href="index.html">Bosh sahifa</a></li>
+            <li><a href="katalog.html">Katalog (REST API)</a></li>
+            <li><a href="api-sahifa.html" class="faol">Tashqi API</a></li>
+            <li><a href="aloqa.html">Aloqa</a></li>
+        </ul>
+    </nav>
+
+    <main class="konteyner">
+        <section>
+            <h2>Davlat nomi bo'yicha qidiruv</h2>
+            <p>Ingliz tilida davlat nomini kiriting (masalan: <code>Uzbekistan</code>, <code>Japan</code>, <code>Germany</code>) va so'rov yuboring.</p>
+
+            <div class="forma-karta">
+                <form id="davlat-qidiruv-forma" class="boshqaruv-paneli api-qidiruv-forma">
+                    <div class="panel-guruh">
+                        <label for="davlat-input">Davlat nomi (inglizcha):</label>
+                        <input type="text" id="davlat-input" placeholder="Masalan: Uzbekistan">
+                    </div>
+                    <button type="submit" id="davlat-qidir-tugma">Qidirish</button>
+                </form>
+
+                <div id="tezkor-davlatlar" class="tezkor-tugmalar">
+                    <button type="button" class="tugma-ikkinchi" data-davlat="Uzbekistan">Uzbekistan</button>
+                    <button type="button" class="tugma-ikkinchi" data-davlat="Turkey">Turkey</button>
+                    <button type="button" class="tugma-ikkinchi" data-davlat="Japan">Japan</button>
+                    <button type="button" class="tugma-ikkinchi" data-davlat="Germany">Germany</button>
+                    <button type="button" class="tugma-ikkinchi" data-davlat="Noto'g'riNom123">Xato sinovi (404)</button>
+                </div>
+
+                <div id="api-holat" class="api-holat" role="status"></div>
+            </div>
+
+            <div id="api-natija" class="kartalar-qatori"></div>
+        </section>
+    </main>
+
+    <footer id="aloqa">
+        <div class="konteyner">
+            <div class="footer-ustunlar">
+                <div class="footer-ustun">
+                    <h3>Loyiha haqida</h3>
+                    <p>Urganch davlat universiteti Dasturiy injiniring yo'nalishi (941-24 guruh) talabasi Suxrob Qo'ziboyevning 5-amaliy ishi.</p>
+                </div>
+                <div class="footer-ustun">
+                    <h3>Tezkor sahifalar</h3>
+                    <p><a href="index.html">Bosh sahifa</a> &middot; <a href="katalog.html">Katalog (REST API)</a> &middot; <a href="api-sahifa.html">Tashqi API</a> &middot; <a href="aloqa.html">Aloqa</a></p>
+                </div>
+                <div class="footer-ustun">
+                    <h3>Biz bilan bog'lanish</h3>
+                    <p>Elektron pochta: <a href="mailto:info@urdu.uz">info@urdu.uz</a></p>
+                    <p>Telefon: <a href="tel:+998991234567">+998 99 123 45 67</a></p>
+                </div>
+            </div>
+            <div class="footer-pastki">
+                <p>&copy; 2026 Dasturlash Atamalari Lug'ati. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#yuqori" class="yuqoriga-tugma">&uarr; Yuqoriga</a>
+
+    <script src="js/ui.js"></script>
+    <script src="js/tashqi-api.js"></script>
+</body>
+</html>

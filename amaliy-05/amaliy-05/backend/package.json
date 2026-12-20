@@ -1,0 +1,15 @@
+{
+  "name": "dasturlash-lugati-api",
+  "version": "1.0.0",
+  "description": "5-amaliy ish: Dasturlash atamalari lug'ati uchun Node.js + Express REST API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Qo'ziboyev Suxrob Alisher o'g'li (941-24)",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

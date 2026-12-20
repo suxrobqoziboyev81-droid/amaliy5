@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dasturlash atamalari lug'ati - Node.js REST API va tashqi ochiq API integratsiyasi bilan.">
+    <title>Dasturlash Atamalari Lug'ati | Bosh sahifa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="yuqori">
+    <header class="sayt-sarlavha">
+        <div class="konteyner">
+            <h1>Dasturlash Atamalari Lug'ati</h1>
+            <p class="sarlavha-ost">5-amaliy ish: Tashqi API va o'z Node.js + Express REST API serverimiz bilan integratsiya</p>
+        </div>
+    </header>
+
+    <nav class="asosiy-menyu">
+        <a href="index.html" class="brend-nomi">IT Lug'at &middot; UrDU</a>
+        <div class="nav-amallar">
+            <a href="katalog.html" class="sevimli-yorliq" title="Sevimli modullar">★ <span id="sevimli-soni">0</span></a>
+            <button type="button" id="mavzu-tugma" class="mavzu-tugma">☾ Tungi rejim</button>
+            <button type="button" id="mobil-menyu-tugma" class="hamburger-tugma" aria-expanded="false" aria-label="Menyuni ochish">☰</button>
+        </div>
+        <ul id="nav-royxat">
+            <li><a href="index.html" class="faol">Bosh sahifa</a></li>
+            <li><a href="katalog.html">Katalog (REST API)</a></li>
+            <li><a href="api-sahifa.html">Tashqi API</a></li>
+            <li><a href="aloqa.html">Aloqa</a></li>
+        </ul>
+    </nav>
+
+    <main class="konteyner">
+        <section>
+            <h2>Loyiha imkoniyatlari</h2>
+            <p>Endilikda «Dasturlash Atamalari Lug'ati» platformasi ikki qismdan iborat: <strong>frontend</strong> (brauzer interfeysi) va <strong>backend</strong> (Node.js + Express REST API serveri). Barcha o'quv modullari <code>http://localhost:3000/api/atamalar</code> manzilidan dinamik yuklanadi.</p>
+
+            <div class="kartalar-qatori">
+                <article class="karta">
+                    <span class="karta-belgi yashil">A qism</span>
+                    <h3>Tashqi ochiq API</h3>
+                    <p>REST Countries ochiq API'dan <code>async/await</code> va <code>fetch</code> yordamida davlatlar ma'lumotlarini olish, yuklanish spinneri va xatolarni boshqarish.</p>
+                    <a href="api-sahifa.html" class="tugma-havola">Tashqi API sahifasi</a>
+                </article>
+
+                <article class="karta">
+                    <span class="karta-belgi kok">B &amp; C qism</span>
+                    <h3>O'z REST API katalogimiz</h3>
+                    <p>Node.js va Express serveriga ulangan katalog: ma'lumotlarni serverdan o'qish (GET), yangi modul qo'shish (POST) va o'chirish (DELETE).</p>
+                    <a href="katalog.html" class="tugma-havola">Katalogga o'tish</a>
+                </article>
+
+                <article class="karta">
+                    <span class="karta-belgi">UI &amp; Forma</span>
+                    <h3>Aloqa va ariza formasi</h3>
+                    <p>JavaScript yordamida tekshiriladigan ro'yxatdan o'tish formasi, tungi rejim (<code>localStorage</code>) va mobil menyu.</p>
+                    <a href="aloqa.html" class="tugma-havola">Aloqa sahifasi</a>
+                </article>
+            </div>
+        </section>
+
+        <aside class="yon-eslatma">
+            <h3>Muallif haqida</h3>
+            <p><strong>Qo'ziboyev Suxrob Alisher o'g'li</strong> &mdash; Urganch davlat universiteti, Dasturiy injiniring kafedrasi, 941-24 guruh talabasi.</p>
+        </aside>
+    </main>
+
+    <footer id="aloqa">
+        <div class="konteyner">
+            <div class="footer-ustunlar">
+                <div class="footer-ustun">
+                    <h3>Loyiha haqida</h3>
+                    <p>Urganch davlat universiteti Dasturiy injiniring yo'nalishi (941-24 guruh) talabasi Suxrob Qo'ziboyevning 5-amaliy ishi.</p>
+                </div>
+                <div class="footer-ustun">
+                    <h3>Tezkor sahifalar</h3>
+                    <p><a href="index.html">Bosh sahifa</a> &middot; <a href="katalog.html">Katalog (REST API)</a> &middot; <a href="api-sahifa.html">Tashqi API</a> &middot; <a href="aloqa.html">Aloqa</a></p>
+                </div>
+                <div class="footer-ustun">
+                    <h3>Biz bilan bog'lanish</h3>
+                    <p>Elektron pochta: <a href="mailto:info@urdu.uz">info@urdu.uz</a></p>
+                    <p>Telefon: <a href="tel:+998991234567">+998 99 123 45 67</a></p>
+                </div>
+            </div>
+            <div class="footer-pastki">
+                <p>&copy; 2026 Dasturlash Atamalari Lug'ati. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#yuqori" class="yuqoriga-tugma">&uarr; Yuqoriga</a>
+
+    <script src="js/ui.js"></script>
+</body>
+</html>

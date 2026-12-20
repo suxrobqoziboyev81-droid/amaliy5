@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aloqa va ro'yxatdan o'tish formasi.">
+    <title>Aloqa | Dasturlash Atamalari Lug'ati</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="yuqori">
+    <header class="sayt-sarlavha">
+        <div class="konteyner">
+            <h1>Aloqa va Kursga Ro'yxatdan O'tish</h1>
+            <p class="sarlavha-ost">JavaScript yordamida tekshiriladigan onlayn ariza formasi</p>
+        </div>
+    </header>
+
+    <nav class="asosiy-menyu">
+        <a href="index.html" class="brend-nomi">IT Lug'at &middot; UrDU</a>
+        <div class="nav-amallar">
+            <a href="katalog.html" class="sevimli-yorliq" title="Sevimli modullar">★ <span id="sevimli-soni">0</span></a>
+            <button type="button" id="mavzu-tugma" class="mavzu-tugma">☾ Tungi rejim</button>
+            <button type="button" id="mobil-menyu-tugma" class="hamburger-tugma" aria-expanded="false" aria-label="Menyuni ochish">☰</button>
+        </div>
+        <ul id="nav-royxat">
+            <li><a href="index.html">Bosh sahifa</a></li>
+            <li><a href="katalog.html">Katalog (REST API)</a></li>
+            <li><a href="api-sahifa.html">Tashqi API</a></li>
+            <li><a href="aloqa.html" class="faol">Aloqa</a></li>
+        </ul>
+    </nav>
+
+    <main class="konteyner">
+        <section>
+            <h2>O'quv guruhiga yozilish arizasi</h2>
+            <div class="forma-karta">
+                <form id="ariza-forma" action="#" method="post" class="ariza-forma" novalidate>
+                    <div id="forma-muvaffaqiyat" class="muvaffaqiyat-xabar" role="status"></div>
+
+                    <div class="forma-ikkilik">
+                        <div class="forma-guruh">
+                            <label for="ism">1. To'liq ism-sharifingiz: *</label>
+                            <input type="text" id="ism" name="talaba_ismi" placeholder="Masalan: Suxrob Qo'ziboyev">
+                            <span id="xato-ism" class="xato-matn"></span>
+                        </div>
+                        <div class="forma-guruh">
+                            <label for="pochta">2. Elektron pochta: *</label>
+                            <input type="email" id="pochta" name="elektron_pochta" placeholder="talaba@urdu.uz">
+                            <span id="xato-pochta" class="xato-matn"></span>
+                        </div>
+                    </div>
+
+                    <div class="forma-ikkilik">
+                        <div class="forma-guruh">
+                            <label for="telefon">3. Telefon raqamingiz (+998XXXXXXXXX): *</label>
+                            <input type="tel" id="telefon" name="telefon_raqami" placeholder="+998991234567">
+                            <span id="xato-telefon" class="xato-matn"></span>
+                        </div>
+                        <div class="forma-guruh">
+                            <label for="bosqich">4. Bosqichingiz (1&ndash;4): *</label>
+                            <input type="number" id="bosqich" name="talaba_bosqichi" min="1" max="4" value="2">
+                            <span id="xato-bosqich" class="xato-matn"></span>
+                        </div>
+                    </div>
+
+                    <div class="forma-guruh">
+                        <label for="sana">5. Boshlash sanasi: *</label>
+                        <input type="date" id="sana" name="boshlash_sanasi">
+                        <span id="xato-sana" class="xato-matn"></span>
+                    </div>
+
+                    <div class="forma-guruh">
+                        <label for="xabar">6. Savol yoki taklifingiz (kamida 10 belgi): *</label>
+                        <textarea id="xabar" name="atama_yoki_savol" rows="4" placeholder="Xabaringizni yozing..."></textarea>
+                        <span id="xato-xabar" class="xato-matn"></span>
+                    </div>
+
+                    <div class="forma-guruh">
+                        <div class="tanlov-band">
+                            <input type="checkbox" id="rozilik" name="qoidalar_roziligi" value="rozi">
+                            <label for="rozilik">Kiritilgan ma'lumotlarning to'g'riligini tasdiqlayman *</label>
+                        </div>
+                        <span id="xato-rozilik" class="xato-matn"></span>
+                    </div>
+
+                    <button type="submit">Arizani yuborish</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer id="aloqa">
+        <div class="konteyner">
+            <div class="footer-ustunlar">
+                <div class="footer-ustun">
+                    <h3>Loyiha haqida</h3>
+                    <p>Urganch davlat universiteti Dasturiy injiniring yo'nalishi (941-24 guruh) talabasi Suxrob Qo'ziboyevning 5-amaliy ishi.</p>
+                </div>
+                <div class="footer-ustun">
+                    <h3>Tezkor sahifalar</h3>
+                    <p><a href="index.html">Bosh sahifa</a> &middot; <a href="katalog.html">Katalog (REST API)</a> &middot; <a href="api-sahifa.html">Tashqi API</a> &middot; <a href="aloqa.html">Aloqa</a></p>
+                </div>
+                <div class="footer-ustun">
+                    <h3>Biz bilan bog'lanish</h3>
+                    <p>Elektron pochta: <a href="mailto:info@urdu.uz">info@urdu.uz</a></p>
+                    <p>Telefon: <a href="tel:+998991234567">+998 99 123 45 67</a></p>
+                </div>
+            </div>
+            <div class="footer-pastki">
+                <p>&copy; 2026 Dasturlash Atamalari Lug'ati. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#yuqori" class="yuqoriga-tugma">&uarr; Yuqoriga</a>
+
+    <script src="js/ui.js"></script>
+</body>
+</html>
